@@ -1,0 +1,32 @@
+[
+  {
+    "question": "Where is the AI Intern role based, and what is the work arrangement?",
+    "expected_answer": "The role is based in Jaipur, Rajasthan and is on-site/work from office.",
+    "expected_evidence": "JD: AI Intern — Location and Internship Type",
+    "answerable": true
+  },
+  {
+    "question": "How long is the internship and what is the stated internship period?",
+    "expected_answer": "The internship duration is 3–6 months, with the stated period December 2026 to May 2027.",
+    "expected_evidence": "JD: AI Intern — Duration and Internship Period",
+    "answerable": true
+  },
+  {
+    "question": "Which main technical capabilities should the intern work on?",
+    "expected_answer": "The role includes AI agents using tools/functions and retrieval, backend/API and database services, production readiness, embedding/chunking/vector search, and human-centric ethical AI.",
+    "expected_evidence": "What you’ll do (Responsibilities)",
+    "answerable": true
+  },
+  {
+    "question": "What does the Mini RAG assessment require for retrieval and answer generation?",
+    "expected_answer": "It requires top-k retrieval (MMR or similar), a reranker before answering, an LLM-generated grounded answer with inline citations mapped to source snippets, and graceful handling of no-answer cases.",
+    "expected_evidence": "Assessments: AI Intern — Requirements, items 3 and 4",
+    "answerable": true
+  },
+  {
+    "question": "What is the exact date and time of the candidate's technical interview?",
+    "expected_answer": "The document does not specify an interview date or time; the system should abstain.",
+    "expected_evidence": "No supporting passage in the provided document",
+    "answerable": false
+  }
+]
