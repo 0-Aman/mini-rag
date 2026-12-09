@@ -120,6 +120,18 @@ Render free instances spin down after inactivity, so the first request after idl
 4. For the unanswerable item, mark abstention correct only if the app clearly says the documents do not contain enough information.
 5. Record the observed counts before calculating the metrics below; do not treat these as pre-measured scores.
 
+### Observed local smoke test (2026-12-09)
+
+All five questions returned HTTP 200 in one live run. Manual review found:
+
+| Result | Observed |
+|---|---:|
+| Answerable cases with expected evidence in the retrieved/reranked sources | 4/4 |
+| Answerable cases answered correctly with citations mapped to displayed sources | 4/4 |
+| Unanswerable cases correctly abstained | 1/1 |
+
+These are results from a five-question smoke test, not a statistically meaningful benchmark. The run used a Qdrant collection that also contained an unrelated pre-existing document, so retrieval scores may be affected by that content. Re-run the evaluation against a fresh, dedicated collection before treating these numbers as final.
+
 Suggested metrics:
 
 - Retrieval hit rate@4 = questions where expected evidence appears in the four reranked chunks / total questions.
